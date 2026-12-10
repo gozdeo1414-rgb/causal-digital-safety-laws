@@ -26,7 +26,7 @@ In July 2025, strict age-verification and child-safety enforcement rules under t
 
 To isolate the causal effect of the UK regulatory shock from broader European digital trends (such as the simultaneous EU-wide search spike in February 2026), we estimate:
 
-\[Y_{it} = \alpha_i + \lambda_t + \beta (\text{UK}_i \times \text{Post}_t) + \epsilon_{it}\]
+$$Y_{it} = \alpha_i + \lambda_t + \beta (\text{UK}_i \times \text{Post}_t) + \epsilon_{it}$$
 
 * **Treatment Unit:** United Kingdom (`GB`)
 * **Control Pool:** Germany (`DE`), France (`FR`), Ireland (`IE`)
