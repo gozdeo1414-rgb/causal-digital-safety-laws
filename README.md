@@ -26,7 +26,7 @@ In July 2025, strict age-verification and child-safety enforcement rules under t
 
 To isolate the causal effect of the UK regulatory shock from broader European digital trends (such as the simultaneous EU-wide search spike in February 2026), we estimate:
 
-\[Y_{it} = \alpha_i + \lambda_t + \beta (\text{UK}_i \times \text{Post}_t) + \epsilon_{it}\]
+\$$Y_{it} = \alpha_i + \lambda_t + \beta (\text{UK}_i \times \text{Post}_t) + \epsilon_{it}$$
 
 * **Treatment Unit:** United Kingdom (`GB`)
 * **Control Pool:** Germany (`DE`), France (`FR`), Ireland (`IE`)
@@ -47,12 +47,12 @@ To isolate the causal effect of the UK regulatory shock from broader European di
 │   ├── raw/          # Unmodified CSV exports from Google Trends
 │   └── processed/    # Cleaned panel dataset (panel_vpn_verisi.csv)
 ├── scripts/
-│   ├── 01_veri_cekme.R                              # Data ingestion and panel construction
-│   ├── 02_nedensel_analiz.R                         # Two-Way Fixed Effects DiD model
-│   ├── 03_saglamlik_testleri.R                      # Placebo test & Event Study estimation
-│   ├── 04_editoryel_grafikler_ve_sentetik_kontrol.R # Synthetic Control & editorial plots
-│   ├── 05_ulke_karsilastirma_paneli.R               # 4-country small multiples visualization
-│   └── 06_final_grafikler_duzeltme.R                # Publication-ready English typography & layout
+│   ├── 01_data_ingestion.R                              # Data ingestion and panel construction
+│   ├── 02_causal_analysis.R                         # Two-Way Fixed Effects DiD model
+│   ├── 03_robustness_checks.R                      # Placebo test & Event Study estimation
+│   ├── 04_synthetic_control_and_plots.R # Synthetic Control & editorial plots
+│   ├── 05_country_small_multiples.R               # 4-country small multiples visualization
+│   └── 06_editorial_typography_fixes.R                # Publication-ready English typography & layout
 └── visuals/          # Publication-ready PNG charts
 ```
 
